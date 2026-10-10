@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Smart Waste Management",
+        "description": "An AI-based system that identifies and segregates waste automatically."
+    },
+    {
+        "title": "AI Healthcare Assistant",
+        "description": "An AI system that helps users understand symptoms and provides health guidance."
+    },
+    {
+        "title": "Solar Smart Charging Hub",
+        "description": "A solar-powered charging station for mobile phones and laptops."
+    },
+    {
+        "title": "Smart Traffic Management",
+        "description": "An AI system that analyses traffic and optimises traffic signals."
+    },
+    {
+        "title": "AI Crop Disease Detection",
+        "description": "An AI system that detects plant diseases from crop images."
+    }
+]

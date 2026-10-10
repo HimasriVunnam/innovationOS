@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InnovationOS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            Innovation<span>OS</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#analyze">Analyze</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Turn Your Ideas Into
+                    <span>Innovations</span>
+                </h1>
+
+                <p>
+                    InnovationOS is an AI-powered innovation intelligence
+                    platform that analyzes your idea, detects similar ideas,
+                    and evaluates its novelty.
+                </p>
+
+                <a href="#analyze" class="hero-button">
+                    Analyze Your Idea
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Analysis Section -->
+
+        <section id="analyze" class="analysis-section">
+
+            <div class="section-heading">
+
+                <h2>Analyze Your Innovation</h2>
+
+                <p>
+                    Enter your innovation idea below to analyze its similarity
+                    with existing ideas.
+                </p>
+
+            </div>
+
+
+            <div class="analysis-container">
+
+                <div class="input-card">
+
+                    <h3>Enter Your Idea</h3>
+
+                    <label for="title">
+                        Idea Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Enter your innovation title"
+                    >
+
+
+                    <label for="description">
+                        Idea Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        rows="7"
+                        placeholder="Describe your innovation idea..."
+                    ></textarea>
+
+
+                    <button id="analyzeButton" onclick="analyzeIdea()">
+                        Analyze Innovation
+                    </button>
+
+                    <p id="loading" class="loading">
+                        Analyzing your innovation...
+                    </p>
+
+                    <p id="errorMessage" class="error-message"></p>
+
+                </div>
+
+
+                <!-- Results -->
+
+                <div
+                    class="result-card"
+                    id="resultCard"
+                >
+
+                    <h3>Analysis Results</h3>
+
+                    <div class="result-placeholder" id="resultPlaceholder">
+
+                        <div class="result-icon">
+                            AI
+                        </div>
+
+                        <p>
+                            Your analysis results will appear here.
+                        </p>
+
+                    </div>
+
+
+                    <div id="results" class="results hidden">
+
+                        <div class="result-item">
+
+                            <span>Idea Title</span>
+
+                            <strong id="resultTitle">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="score-container">
+
+                            <div class="score-box">
+
+                                <span>Verdict</span>
+
+                                <strong id="verdict">
+                                    -
+                                </strong>
+
+                            </div>
+
+
+                            <div class="score-box">
+
+                                <span>Novelty Score</span>
+
+                                <strong id="noveltyScore">
+                                    -
+                                </strong>
+
+                            </div>
+
+
+                            <div class="score-box">
+
+                                <span>Similarity</span>
+
+                                <strong id="similarityScore">
+                                    -
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="similar-idea">
+
+                            <h4>
+                                Most Similar Idea
+                            </h4>
+
+                            <h3 id="similarTitle">
+                                -
+                            </h3>
+
+                            <p id="similarDescription">
+                                -
+                            </p>
+
+                            <span id="similarScore">
+                                -
+                            </span>
+
+                        </div>
+
+
+                        <div class="top-ideas">
+
+                            <h4>
+                                Top Similar Ideas
+                            </h4>
+
+                            <div id="topIdeasList">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+
+        <section id="about" class="about-section">
+
+            <h2>About InnovationOS</h2>
+
+            <p>
+                InnovationOS uses Artificial Intelligence and semantic
+                similarity analysis to help innovators understand how their
+                ideas relate to existing innovations.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 InnovationOS | AI-Powered Innovation Intelligence
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
